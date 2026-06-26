@@ -3,5 +3,5 @@ function mostrarMensagem() {
         "Parabéns! Seu projeto está funcionando corretamente.";
 }   
 window.onload = function() {
-    alert("Bem-vindo ao Site full satck Tarde!");  
+    alert("Bem-vindo ao Site full satck Tarde!"); 
 }; 
