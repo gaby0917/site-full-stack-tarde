@@ -43,6 +43,12 @@
         <section>
             <h2>Repositório</h2>
             <p>Projeto criado durante a disciplina de Metodologia Ágeis.</p>
+        </section>
+        <section id="contato">
+           <h2>contato</h2>
+           <p>jamilysilva3614@gmail.com</p>
+           <p>gabyamaral2805@gmail.com</p>
+           <p>adrielemartel029@gmail.com</p>
 </section>
 <footer>
     <p>&copy; 2026 - Site Full Stack Tarde</p>
