@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+a<!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
@@ -14,6 +14,12 @@
         <p>Exemplo de projeto utilizando Git, GitHub e Trello.</p>
     </header>
 
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#contato">Contato</a>
+    </nav>
+    
     <main>
         <section id="sobre">
             <h2>Sobre o Projeto</h2>
@@ -41,7 +47,16 @@
     <footer>
         <p>&copy; 2026 - Site Full Stack Tarde</p>
     </footer>
-<script src="scripts/script.js"></script>
+
+    <script>
+        window.onload=function(){
+            alert("Bem-vindo ao Site Full Stack Tarde!");
+        };
+function mostrarmensagem(){
+    document.getElementById("mensagem").innerHTML=
+    "Obrigado por visitar o Site Full Stack Tarde!";
+}
+</script>
 </body>
 </html>  
 
